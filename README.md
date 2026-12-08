@@ -6,7 +6,7 @@
 [![Binaries](https://img.shields.io/github/actions/workflow/status/nebhanval/laclog/release.yml?style=flat-square&label=binaries)](https://github.com/nebhanval/laclog/actions)
 [![Zero Crates](https://img.shields.io/badge/rust-0%20crates-1f2937?style=flat-square&logo=rust&logoColor=f97316)](Cargo.toml)
 [![License](https://img.shields.io/badge/license-AGPL--3.0%20%2F%20Commercial-2563eb?style=flat-square)](COMMERCIAL_LICENSE.md)
-[![Polar.sh](https://img.shields.io/badge/Pro%20Pack%20%26%20License-Polar.sh-16a34a?style=flat-square)](https://polar.sh/checkout/polar_c_sQUvVtYiUxtf7IQheoGPCPjLJVPabTMBQFTKs1xPE46)
+[![Polar.sh](https://img.shields.io/badge/Pro%20Pack%20%26%20License-Polar.sh-16a34a?style=flat-square)](https://buy.polar.sh/polar_cl_oTTF7vGjarOVmQiPOiaiXiBtLcPNFF2vfjxfF3wDJAd)
 
 Pure-Rust, zero-dependency lossless compressor and index-less search engine for system logs, NDJSON, CSV, and tabular telemetry.
 
@@ -101,4 +101,4 @@ Measured on realistic synthetic corpora (`3/3` SHA-256 PASS):
 ## License & Commercial Use
 
 - **Open Source:** GNU **AGPL-3.0** ([LICENSE](LICENSE)).
-- **Pro Pack (\$29) & Commercial Licenses (\$149 Indie / \$499/yr Enterprise):** Pre-built binaries, SHA-256 archival/audit scripts, `logrotate` config, and permissive proprietary licensing → **[Buy on Polar.sh](https://polar.sh/checkout/polar_c_sQUvVtYiUxtf7IQheoGPCPjLJVPabTMBQFTKs1xPE46)** (details in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)).
+- **Pro Pack (\$29) & Commercial Licenses (\$149 Indie / \$499/yr Enterprise):** Pre-built binaries, SHA-256 archival/audit scripts, `logrotate` config, and permissive proprietary licensing → **[Buy on Polar.sh](https://buy.polar.sh/polar_cl_oTTF7vGjarOVmQiPOiaiXiBtLcPNFF2vfjxfF3wDJAd)** (details in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)).
