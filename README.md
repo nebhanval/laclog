@@ -1,4 +1,12 @@
+<img src="assets/logo.png" alt="laclog" width="52" />
+
 # laclog
+
+[![Release](https://img.shields.io/github/v/release/nebhanval/laclog?style=flat-square&color=f97316)](https://github.com/nebhanval/laclog/releases)
+[![Binaries](https://img.shields.io/github/actions/workflow/status/nebhanval/laclog/release.yml?style=flat-square&label=binaries)](https://github.com/nebhanval/laclog/actions)
+[![Zero Crates](https://img.shields.io/badge/rust-0%20crates-1f2937?style=flat-square&logo=rust&logoColor=f97316)](Cargo.toml)
+[![License](https://img.shields.io/badge/license-AGPL--3.0%20%2F%20Commercial-2563eb?style=flat-square)](COMMERCIAL_LICENSE.md)
+[![Polar.sh](https://img.shields.io/badge/Pro%20Pack%20%26%20License-Polar.sh-16a34a?style=flat-square)](https://polar.sh/checkout/polar_c_sQUvVtYiUxtf7IQheoGPCPjLJVPabTMBQFTKs1xPE46)
 
 Pure-Rust, zero-dependency lossless compressor and index-less search engine for system logs, NDJSON, CSV, and tabular telemetry.
 
