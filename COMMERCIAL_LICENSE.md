@@ -18,7 +18,7 @@
 | **Enterprise Commercial License** | Permissive proprietary license for companies with `>= 25` employees or OEM/SaaS redistribution | **\$499 / year** |
 
 **Purchase instantly (automated receipt & license certificate via Polar.sh):**
-- Storefront: **[https://polar.sh/laclog](https://polar.sh/laclog)**
+- Checkout: **[Buy on Polar.sh](https://polar.sh/checkout/polar_c_sQUvVtYiUxtf7IQheoGPCPjLJVPabTMBQFTKs1xPE46)**
 - Custom / OEM licensing inquiries: open a GitHub issue or contact via Polar.sh.
 
 ---
