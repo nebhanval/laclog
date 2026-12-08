@@ -1,0 +1,6 @@
+/target
+*.lacl
+*.tmp
+*.bench.tmp.lacl
+__pycache__/
+.DS_Store
