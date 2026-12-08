@@ -93,4 +93,4 @@ Measured on realistic synthetic corpora (`3/3` SHA-256 PASS):
 ## License & Commercial Use
 
 - **Open Source:** GNU **AGPL-3.0** ([LICENSE](LICENSE)).
-- **Pro Pack (\$29) & Commercial Licenses (\$149 Indie / \$499/yr Enterprise):** Pre-built binaries, SHA-256 archival/audit scripts, `logrotate` config, and permissive proprietary licensing → **[polar.sh/get-laclog](https://polar.sh/laclog)** (details in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)).
+- **Pro Pack (\$29) & Commercial Licenses (\$149 Indie / \$499/yr Enterprise):** Pre-built binaries, SHA-256 archival/audit scripts, `logrotate` config, and permissive proprietary licensing → **[polar.sh/laclog](https://polar.sh/laclog)** (details in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)).
